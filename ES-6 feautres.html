@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+    // Destructured ,let,spread
+    const person={
+        name:"Alice",
+        age:30,
+        country:"India"
+    };
+    const { name, age}=person;
+    console.log(`Destructured Name:${name},Age:${age}`);
+    //array Destructed
+    const fruits=["apple","banana","mango"];
+    const[firstFruit,secondFruit]=fruits;
+    console.log(`fruits:${firstFruit},${secondFruit}`);
+    //spread operator
+    const arr1=[1,2,3];
+    const arr2=[4,5,6];
+    const combined=[...arr1,...arr2];
+    console.log("Combined array using Spread:",combined);
+
+    const student={id:101,name:"John"};
+    const marks={math:90,science:85};
+    const fullDetails={...student,...marks};
+    console.log("Student Details with the Spread:",fullDetails);
+    
+   </script> 
+</body>
+</html>

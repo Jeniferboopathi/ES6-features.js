@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=].0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //traditional function
+        function addTraditional(a,b){
+            return a+b;
+        }
+        //Arrow fnction-basic Syntax
+        const addArrow=(a,b) => a+b;
+        console.log("Arrow Functions:5+3=",addArrow(5,3));
+        //Arrow fnction with single parameter (no parantehesis needed)
+        const square=x => x*x;
+        console.log("Arrow Function Square of 4:",square(4));
+        //arrow function with no paramter
+        const greet=() => "Hello, world!";
+        console.log("Arrow Function with greet:",(greet));
+        //Arrow function with multiple statements
+        const multiplyAndLog =(x,y) => {
+            console.log("Multiply",x,"and",y);
+            return x*y;
+        }
+        console.log("Result of multiplyAndLog(3,4):",multiplyAndLog(3,4));
+    </script>
+</body>
+</html>
